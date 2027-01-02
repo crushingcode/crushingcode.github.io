@@ -132,6 +132,13 @@ title: Showcase
         imageStyle="object-fit:cover; aspect-ratio:16/9;"
       >}}
 
+      {{< card
+        link="https://nisrulz.com/img-slim/"
+        title="Img-Slim"
+        image="img/oss/img_slim.webp"
+        imageStyle="object-fit:cover; aspect-ratio:16/9;"
+      >}}
+
 {{< /cards >}}
 
 ### Web Apps
